@@ -1,0 +1,4 @@
+﻿  소스.c
+C:\Users\user\source\repos\자료구조\소스.c(42,28): warning C4305: '함수': 'int'에서 'name'(으)로 잘립니다.
+C:\Users\user\source\repos\자료구조\소스.c(44,28): warning C4305: '함수': 'int'에서 'name'(으)로 잘립니다.
+  자료구조.vcxproj -> C:\Users\user\source\repos\자료구조\x64\Debug\자료구조.exe
